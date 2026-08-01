@@ -18,7 +18,7 @@
   <br>
   <a href="https://github.com/khanmustkeem3040-hash/TigerScan-Security"><img src="https://img.shields.io/github/repo-size/khanmustkeem3040-hash/TigerScan-Security?style=for-the-badge&logo=files&color=238636" /></a>
   <a href="https://github.com/khanmustkeem3040-hash/TigerScan-Security/releases"><img src="https://img.shields.io/badge/release-v1.0.0-238636?style=for-the-badge&logo=github" /></a>
-  <a href="https://t.me/mustkeemkhan"><img src="https://img.shields.io/badge/telegram-channel-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" /></a>
+  <a href="https://github.com/khanmustkeem3040-hash"><img src="https://img.shields.io/badge/Developer-Mustkeem%20Khan-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
 ---
